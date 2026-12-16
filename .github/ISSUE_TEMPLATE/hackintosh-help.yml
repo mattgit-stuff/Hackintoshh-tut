@@ -1,1 +1,81 @@
+name: Setup Help
+description: Stuck at setting up? Fill out this form!
+title: "[Help]: "
+labels: ["help wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out! Please fill out your hardware details below so we can troubleshoot your setup faster.
+
+  - type: dropdown
+    id: macos-version
+    attributes:
+      label: Which macOS version are you trying to install?
+      options:
+        - macOS Tahoe (26)
+        - macOS Sequoia (15)
+        - macOS Sonoma (14)
+        - macOS Ventura (13)
+        - macOS Monterey (12)
+        - Older macOS version
+    validations:
+      required: true
+
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU Model
+      description: Tell us your exact processor model.
+      placeholder: e.g., Intel Core i5-10400F or AMD Ryzen 5 5600
+    validations:
+      required: true
+
+  - type: input
+    id: motherboard
+    attributes:
+      label: Motherboard or Laptop Model
+      placeholder: e.g., MSI B460M Pro or Lenovo ThinkPad T480
+    validations:
+      required: true
+
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics Card (iGPU / dGPU)
+      placeholder: e.g., Intel UHD 630, AMD RX 6600, or NVIDIA GTX 1060
+    validations:
+      required: true
+
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where did you get stuck?
+      options:
+        - Running OpCore-Simplify / Building EFI
+        - BIOS Settings
+        - Booting from USB (OpenCore Picker / Verbose text)
+        - Inside macOS Installer / Disk Utility
+        - Post-Install (Audio, Wi-Fi, Sleep, etc.)
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem-description
+    attributes:
+      label: What happened? (Describe the issue or error)
+      description: Paste, drag or drop your screenshot, picture or anything that could help!
+      placeholder: Explain what happened or paste any error messages here...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick Checklist
+      options:
+        - label: I backed up my important data before starting.
+          required: true
+        - label: I checked the General Configuration / BIOS settings in the README.
+          required: false
 
