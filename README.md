@@ -69,8 +69,6 @@ OpCore-Simplify will now export your hardware report—this may take a moment.
 
 Once finished, you will see a list of your hardware (CPU, GPU, Audio, Wi-Fi, etc.) and your compatible macOS versions (e.g., Up to macOS 26 Tahoe).
 
-<img width="1355" height="874" alt="Screenshot 2026-12-17 at 19 59 19" src="https://github.com/user-attachments/assets/874607d1-d3cb-4d53-bb27-420136a19a72" />
-
 > [!TIP]
 > For the best stability and compatibility, choose a macOS version **supported by all of your hardware**. For example, if your CPU supports macOS 26 Tahoe, but your Wi-Fi card only supports up to Sonoma 14, **choose Sonoma 14**. You can still pick the newest version, but unsupported hardware like Wi-Fi or speakers **may not work properly.**
 
@@ -90,7 +88,7 @@ OpCore-Simplify will now finish generating your hardware report. If it takes a l
 ### 1.3 OpCore-Simplify | Build EFI
 Next, you will see a summary screen showing your selected macOS version and your Mac Model (which macOS uses to identify your PC as a real Mac).
 **Press 6** on your keyboard (and press Enter if needed) to select and build your EFI.
-<img width="1355" height="874" alt="Screenshot 2026-12-17 at 20 12 12" src="https://github.com/user-attachments/assets/34747b99-f793-46cc-b029-0331adfaee5f" />
+
 
 OpCore-Simplify will now generate your macOS EFI folder. This will take a few minutes depending on your macOS version, PC speed, and internet connection—grab a snack or a drink while you wait!
 
